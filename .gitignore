@@ -1,0 +1,66 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env
+.env.*
+!.env.example
+*.env
+
+# Google OAuth credentials (use environment variables instead)
+
+# Local EAS settings; commit eas.json if it contains no secrets
+eas.local.json
+expo-env.js
+
+# Local build artifacts & logs
+"Logs and error"/
+*.log
+*.jpeg
+*.jpg
+*.png
+layout 01.jpeg
+
+# IDE & editor
+.claude/
+.vscode/
+.idea/
+
+# Local plugin node_modules (keep plugin source)
+plugins/node_modules/
+
+# typescript
+*.tsbuildinfo
+
+# generated native folders
+/ios
+/android

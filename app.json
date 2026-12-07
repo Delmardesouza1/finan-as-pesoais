@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "Economiza",
+    "slug": "controle-gastos",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.economiza.controlegastos",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-secure-store",
+      "expo-web-browser",
+      "./plugins/with-mlkit-ocr-gradle-fix"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "9c1fba4d-8f02-43a9-bec3-6bb9569c1370"
+      }
+    },
+    "owner": "delmar12"
+  }
+}
