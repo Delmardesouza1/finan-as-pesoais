@@ -31,7 +31,32 @@ yarn-error.*
 *.pem
 
 # local env files
-.env*.local
+.env
+.env.*
+!.env.example
+*.env
+
+# Google OAuth credentials (use environment variables instead)
+
+# Local EAS settings; commit eas.json if it contains no secrets
+eas.local.json
+expo-env.js
+
+# Local build artifacts & logs
+"Logs and error"/
+*.log
+*.jpeg
+*.jpg
+*.png
+layout 01.jpeg
+
+# IDE & editor
+.claude/
+.vscode/
+.idea/
+
+# Local plugin node_modules (keep plugin source)
+plugins/node_modules/
 
 # typescript
 *.tsbuildinfo
